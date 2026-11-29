@@ -1,6 +1,6 @@
 {
   "name": "angular-v22-sitemap-generator",
-  "version": "4.0.7",
+  "version": "4.0.8",
   "description": "Generates a sitemap.xml file for Angular projects",
   "keywords": [
     "sitemap",
