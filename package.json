@@ -3,6 +3,7 @@
   "version": "4.0.9",
   "description": "Generates a sitemap.xml file for Angular projects",
   "keywords": [
+    "front-end",
     "sitemap",
     "xml",
     "sitemap.xml",
